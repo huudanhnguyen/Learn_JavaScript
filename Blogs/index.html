@@ -1,0 +1,77 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>blogs</title>
+    <style>
+      #blogs {
+        font-family: Arial, Helvetica, sans-serif;
+        border-collapse: collapse;
+        width: 100%;
+      }
+
+      #blogs td,
+      #blogs th {
+        border: 1px solid #ddd;
+        padding: 8px;
+      }
+
+      #blogs tr:nth-child(even) {
+        background-color: #f2f2f2;
+      }
+
+      #blogs tr:hover {
+        background-color: #ddd;
+      }
+
+      #blogs th {
+        padding-top: 12px;
+        padding-bottom: 12px;
+        text-align: left;
+        background-color: #04aa6d;
+        color: white;
+      }
+      input {
+            padding: 10px; /* Tăng padding cho dễ nhìn */
+            flex-grow: 1; /* Cho phép input co giãn */
+            margin-right: 10px; /* Thêm khoảng cách bên phải */
+            border: 1px solid #ccc; /* Thêm viền cho input */
+            border-radius: 4px; /* Bo góc nhẹ */
+            
+        }
+    </style>
+  </head>
+  <body>
+    <h1>Table List blogs</h1>
+    <span>Create new Blog</span>
+    <div >
+      <label>Author:</label>
+      <input type="text" id="author" />
+    </div>
+    <div>
+      <label>Title:</label>
+      <input type="text" id="title" />
+    </div>
+    <div>
+      <label>Content:</label>
+      <input type="text" id="content" />
+    </div>
+    <button class id="btnSave">Save</button>
+
+    <br /><br />
+
+    <table id="blogs">
+      <thead>
+        <th>Id</th>
+        <th>Author</th>
+        <th>Title</th>
+        <th>Content</th>
+        <th>Action</th>
+      </thead>
+      <tbody>
+        <!-- Dữ liệu sẽ được chèn vào đây bởi Script.js -->
+      </tbody>
+    </table>
+    <script src="Script.js"></script>
+  </body>
+</html>
